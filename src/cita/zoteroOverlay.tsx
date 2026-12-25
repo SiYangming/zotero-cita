@@ -750,11 +750,7 @@ class ZoteroOverlay {
 							// because we can only call variables s to maintain translatewiki compatibility
 							setL10nArgs(`{"s": "${newCount}"}`);
 						}}
-						editable={
-							ZoteroPane.collectionsView
-								? ZoteroPane.collectionsView.editable
-								: true
-						}
+						editable={item.isEditable()}
 					/>,
 				);
 
@@ -846,11 +842,7 @@ class ZoteroOverlay {
 								hidden: hidden,
 							});
 						}}
-						editable={
-							ZoteroPane.collectionsView
-								? ZoteroPane.collectionsView.editable
-								: true
-						}
+						editable={item.isEditable()}
 					/>,
 				);
 			},

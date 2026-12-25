@@ -1,6 +1,6 @@
 {
 	"name": "zotero-cita",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"description": "Cita: a Wikidata addon for Zotero",
 	"config": {
 		"addonName": "Zotero Cita",
@@ -9,7 +9,7 @@
 		"addonInstance": "ZoteroCita",
 		"prefsPrefix": "extensions.cita",
 		"releasePage": "https://github.com/zotero-cita/zotero-cita/releases",
-		"updateJSON": "https://github.com/zotero-cita/zotero-cita/releases/latest/download/update.json"
+		"updateJSON": "https://github.com/SiYangming/zotero-cita/releases/latest/download/update.json"
 	},
 	"main": "src/index.ts",
 	"scripts": {
